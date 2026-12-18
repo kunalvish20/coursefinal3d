@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-18",
+  "source": "Prior CourseFlow Editor Fixed ZIP",
+  "node_tests_passed": 32,
+  "node_tests_failed": 0,
+  "syntax_parsed": 29,
+  "production_build": "blocked_missing_linux_rollup_native_dependency",
+  "provider_e2e": "not_executed",
+  "files": [
+    {
+      "path": ".env.example",
+      "sha256": "40b5914baf2344ac9fc41c6bbba86652b88ccf9d81f1cadcd6f1073aac966666"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "6a56ebfbc23aaecad12a65e529cd18e5f5e0ebd210741f342b1a6de088e97636"
+    },
+    {
+      "path": "README-CRM-MUX.md",
+      "sha256": "8af846a8a3af826ee33c6153d5d5c9cae8d4b8fdeea7e9673d306a2784dd640f"
+    },
+    {
+      "path": "README-EDITOR-SECURITY.md",
+      "sha256": "5121dc1e5acd37b5716e845baed5a39a4804574d08e990bf56ab4a4414f624ea"
+    },
+    {
+      "path": "README-PRODUCTION-REPORT.md",
+      "sha256": "397fe34887b1451d911ba133cf86dd6e16a7b7cf81298a55799885ed4437f365"
+    },
+    {
+      "path": "README-STUDIO.md",
+      "sha256": "6fb40d91cb4a3e9dd6fb08272cf9bdd95da15956793a45ae04ddad0a3ed31e22"
+    },
+    {
+      "path": "README-UPGRADE.md",
+      "sha256": "900ddefc1b36307bcfec1d1ad6335e52093da6d2a93bcf4ec7379523ab4e27c5"
+    },
+    {
+      "path": "README.md",
+      "sha256": "722d25a65a496136d61c75512e1bdcb01bfa189dfa67b163afc3e160d39c0070"
+    },
+    {
+      "path": "TEST-RESULTS-2026-12-18.md",
+      "sha256": "0b01c29d4f79643af922ef3be7282b46a96fa737bef49ab273ffa1674b641162"
+    },
+    {
+      "path": "TEST-RESULTS.txt",
+      "sha256": "2988fba7c918e632cddd3a18267739c6b943d2895aaa7f1e66d4a0b16189b59e"
+    },
+    {
+      "path": "desktop/drive.mjs",
+      "sha256": "79323e4e1455a5fb5dee8be8781d656c79aae1c3b254d3639d3fcc1a6ea0e18a"
+    },
+    {
+      "path": "desktop/index.html",
+      "sha256": "41c7479732becac1e7c2c6cc5ea546b923aa11922626d3cd4d9c99f7571cae98"
+    },
+    {
+      "path": "desktop/main.mjs",
+      "sha256": "d016e0fba468feadc4a7c5658d0c07c3404515864e5cd442410cf64b39f235a9"
+    },
+    {
+      "path": "desktop/preload.cjs",
+      "sha256": "c193ab5e47bec1615c4adb0cf7711edc592e3451954826bba69417d3ff8cd0b3"
+    },
+    {
+      "path": "desktop/quality.mjs",
+      "sha256": "9b6930b87b425bd4378ff43f6e1b78f6bff0e1ef14908738e73dc8ec78b0b731"
+    },
+    {
+      "path": "desktop/renderer.mjs",
+      "sha256": "5bcf03c54e1f1f6a4ae976b5cf36e5bd86fd1c6b3f0613d17a1a15caf14f2b33"
+    },
+    {
+      "path": "desktop/studio.css",
+      "sha256": "0fd180a1cce874db01b443d29fb512b8c6c6aaa8f5da31d1d452b549865e3345"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "sha256": "9502aed2fb51d69e7e2ab1ed12ff81f2a8460b4cdbe2a45862e5d1b5a18cfee2"
+    },
+    {
+      "path": "index.html",
+      "sha256": "0a5df93a4438d0e7d924718941abdc8004a61779583c41bcfb18692f6abae819"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "58c2347d91c5f852db0b6051724240c222a9100e2afbc7318e553b87c186f361"
+    },
+    {
+      "path": "package.json",
+      "sha256": "da3fdb925689c00733e1cf5ceba015a96ba419f5a5ac29715f443917ad15fcb4"
+    },
+    {
+      "path": "reports/build-attempt-2026-12-18.log",
+      "sha256": "3c21483fc0d054a48f7e543761261eebdaee316f5c7a3f5c3b4f1c1268b0e255"
+    },
+    {
+      "path": "reports/npm-test-2026-12-18.log",
+      "sha256": "239d00b253d7253f8b8a70bbcd1f10ad083df8d06f41ff42f70189bb0a3a7daa"
+    },
+    {
+      "path": "reports/source-syntax-2026-12-18.log",
+      "sha256": "9740636145dc65cce52f956fa526169eab7cb50e9f69730cbdd22536023f29f8"
+    },
+    {
+      "path": "scripts/doctor.mjs",
+      "sha256": "4b8c6370254ecc70f68879e0b3a9ffed53b08713b383893074197995c85d94af"
+    },
+    {
+      "path": "scripts/setup.mjs",
+      "sha256": "86080c8e00639985eb53bccf42dc3fd4050588b88b7bb6aaeee0ea27cb9ce56e"
+    },
+    {
+      "path": "src/Builder.jsx",
+      "sha256": "efa817a45660102991b043e1a099ae48f5104ee5f4b85b753ab7f412bd8d0a14"
+    },
+    {
+      "path": "src/hierarchy.js",
+      "sha256": "6b47d8fabca78c2ecd729da8cb21dc412b04e0d312ed1959131a919030e5d3d7"
+    },
+    {
+      "path": "src/integrations/mux/chunkedUpload.js",
+      "sha256": "1b6be7daa1cedc9f379326dc1b8c9811c451cf66ed7257acdef43b23fdac373a"
+    },
+    {
+      "path": "src/lib.js",
+      "sha256": "876796e1396413d3202ff25a0f0d3fde6823ffeff316b09d1c93e1117f43ead4"
+    },
+    {
+      "path": "src/logic.js",
+      "sha256": "5ec3c69ac4225104566d1c0c69761989bb37c0c23fb8224db45607f4d7823b40"
+    },
+    {
+      "path": "src/main.jsx",
+      "sha256": "078a450254c243ee6b4df43f406b4ccc710c2d73f5b001de6e9fdf43f7345f9c"
+    },
+    {
+      "path": "src/media.js",
+      "sha256": "91148f74ce471f0b12e3b9ac498b092c7601bc5cab1934faaaa4781098b404f5"
+    },
+    {
+      "path": "src/style.css",
+      "sha256": "d45e831c22da1ba300019764e402a80f30ac09f48e21f1a7745fe2917dc5a3fd"
+    },
+    {
+      "path": "supabase/config.toml",
+      "sha256": "0981383b937232fd96a68cd352087c66c6e7ba601fd7cbe1ed0dae9ba72ffb13"
+    },
+    {
+      "path": "supabase/functions/_shared/common.ts",
+      "sha256": "6674f37306209e1409611e182c1f74f3995282d42f955c73c3ea09e77e7b6d1d"
+    },
+    {
+      "path": "supabase/functions/automation-worker/index.ts",
+      "sha256": "d9755f8611c700f28ed7c01f546807cdc62b64f427eddbed45b060423a656ff5"
+    },
+    {
+      "path": "supabase/functions/claim-purchases/index.ts",
+      "sha256": "8595cb06581e13aa49d92f3fd58d07a7bb25a1e8dacf4f6c64a72cccc502930c"
+    },
+    {
+      "path": "supabase/functions/create-order/index.ts",
+      "sha256": "f92d5f5bbea1bb64ea21875a9703389c938072edfb11f645c8a64d204f1268d4"
+    },
+    {
+      "path": "supabase/functions/crm/index.ts",
+      "sha256": "e904170a3c0bbbd58028be0f35b6edf3d7fe757aec774a23b340e21e39b56982"
+    },
+    {
+      "path": "supabase/functions/mux-media/index.ts",
+      "sha256": "fc9c1fe04270fd59f5eb9dff5a53b3f3dabe49a2b99be7c03f9da6ed1b495a55"
+    },
+    {
+      "path": "supabase/functions/mux-webhook/index.ts",
+      "sha256": "7eaed750f7dfb10490f001853102374322c8e50fc99830eecafcaad7b4e8e9c7"
+    },
+    {
+      "path": "supabase/functions/payment-webhook/index.ts",
+      "sha256": "138d8606060d45b3fdf798d93c9dadad71ff2666446200924774156ec2c30439"
+    },
+    {
+      "path": "supabase/functions/reconcile-payments/index.ts",
+      "sha256": "2fd61f9c8852454493ac3482f54730db57ab028a12c673a5783ae94ff9bea091"
+    },
+    {
+      "path": "supabase/functions/refund-payment/index.ts",
+      "sha256": "6e1e5a3944c6ce54086a6a9823c6a9c887148fb0d86cd290beb618eb2a9aa929"
+    },
+    {
+      "path": "supabase/functions/verify-payment/index.ts",
+      "sha256": "7c79b72cbf0124bfedce6e124da1f47129efde6103170f5bbf5fdae48ca1dfae"
+    },
+    {
+      "path": "supabase/migrations/202612110001_hierarchy.sql",
+      "sha256": "81324f245d7ee35cc0f098037e32495724415114ad8207965ca40adbb5f035e2"
+    },
+    {
+      "path": "supabase/migrations/202612110002_recording_backups.sql",
+      "sha256": "642c433b7064872b06e864ec964b8875758efe3de4f8e3117bebe764ebd0ab08"
+    },
+    {
+      "path": "supabase/migrations/202612180001_crm_mux.sql",
+      "sha256": "c3c99da208cd820c2bea1bc572b18a286ec2a9853558fd60f4a913dc63319f06"
+    },
+    {
+      "path": "supabase/migrations/202612180002_core_hardening.sql",
+      "sha256": "f003e542234998ef1285212feda1995863240f72762bf8954f39f0274882e8dd"
+    },
+    {
+      "path": "supabase/schema.sql",
+      "sha256": "3a0f921af00579217682445bc039a9045ef984fe81c4c1df20cd5db0a04cb839"
+    },
+    {
+      "path": "tests/hierarchy.test.js",
+      "sha256": "f7eb8c3b858b6b3eadccadd198c5df5527ac8f29bfa21de5c524b656d1ebf7ae"
+    },
+    {
+      "path": "tests/integrity.test.js",
+      "sha256": "e170b78b5575a24b5cf2bfca3f0536750f342190b273352370986c051ec59110"
+    },
+    {
+      "path": "tests/logic.test.js",
+      "sha256": "29f65c58ce320953065d5b490628b816371fc10af603c08aec8578f0cffe7c6a"
+    },
+    {
+      "path": "tests/mux-upload.test.js",
+      "sha256": "4839b762ec94f25935faa36f3640d39dcebcac794ac0638e228b1ce0bca8201c"
+    },
+    {
+      "path": "tests/recording.test.js",
+      "sha256": "ceafe628a0e2ebe07f36a628284ed2df36411b35441513a26eb2e3f4559aaffc"
+    },
+    {
+      "path": "vercel.json",
+      "sha256": "42b31b9df18882bfa43c4fe50af521ca2fe3a6b25bf698fed9a75419ff2e61a3"
+    },
+    {
+      "path": "vite.config.js",
+      "sha256": "adcc1250e15e9bccb03f8dacf49e4a24ef5403536ed25a6ccfca36dc9e61fdc2"
+    }
+  ]
+}

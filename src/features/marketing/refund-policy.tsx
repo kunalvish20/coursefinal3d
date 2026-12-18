@@ -1,0 +1,10 @@
+import { LegalPage } from './legal/LegalPage';
+export default function RefundPolicyPage() {
+  return <LegalPage eyebrow="PAYMENT SUPPORT" title="Refund & Cancellation Policy" intro="We reserve course capacity and prepare learning access for each enrolment. This policy explains when a refund is available and how to request one." sections={[
+    { title: 'Before the course begins', paragraphs: ['You may request cancellation at least 48 hours before your first scheduled live session, provided you have not accessed recordings or downloadable course resources. Eligible cancellations will be refunded to the original payment method.'] },
+    { title: 'After access or the first session', paragraphs: ['Once you access recordings or downloadable resources, or your first scheduled live session has begun, we generally do not offer a refund for a change of mind, inability to attend, or an expected business result. You may still request help with access or a missed session, and any rights available under applicable law remain unaffected.'] },
+    { title: 'Payment errors and delivery issues', paragraphs: ['Contact us if you were charged twice, a payment failed but was debited, or we materially fail to provide the purchased course. We will verify the payment and provide access, a suitable remedy or a refund as appropriate. This policy does not limit any refund or other remedy required by applicable law.'] },
+    { title: 'How to request a refund', paragraphs: ['Email 3dprintingmillinaire@gmail.com from the address used at enrolment. Include your name, mobile number, Razorpay payment or order ID, date of payment and reason for the request. Please avoid sending card numbers, UPI PINs or other payment credentials. We aim to review a complete request within seven business days.'] },
+    { title: 'Refund timing', paragraphs: ['When we approve a refund, we aim to initiate it through Razorpay within seven business days. The time for funds to appear in your account depends on your bank, card issuer or payment provider. We will share a refund reference where available.'] },
+  ]} />;
+}

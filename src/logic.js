@@ -1,0 +1,2 @@
+export function lessonState(lessons, completed, assessments, passed, isAdmin=false){const done=new Set(completed),ok=new Set(passed);let blocked=false;return [...lessons].sort((a,b)=>a.position-b.position).map(l=>{const quiz=assessments.find(a=>a.lesson_id===l.id);const state={...l,quiz,done:done.has(l.id),passed:!quiz||ok.has(quiz.id),locked:!isAdmin&&blocked};if(!state.done||!state.passed)blocked=true;return state})}
+export const percent=(n,total)=>total?Math.round(100*n/total):0;

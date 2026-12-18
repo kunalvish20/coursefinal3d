@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {orderedLessons,groupedLessons} from '../src/hierarchy.js';import {lessonState} from '../src/logic.js';
+const chapters=[{id:'c2',position:2,title:'Second'},{id:'c1',position:1,title:'First'}],topics=[{id:'s2',chapter_id:'c2',position:1,title:'Advanced'},{id:'s1',chapter_id:'c1',position:1,title:'Intro'}],lessons=[{id:'l2',subtopic_id:'s2',position:1},{id:'l1',subtopic_id:'s1',position:5}];
+test('chapter ordering overrides legacy flat lesson positions',()=>assert.deepEqual(orderedLessons(lessons,chapters,topics).map(l=>l.id),['l1','l2']));
+test('assessment failure blocks next chapter',()=>{const ls=orderedLessons(lessons,chapters,topics);assert.equal(lessonState(ls,['l1'],[{id:'a1',lesson_id:'l1'}],[])[1].locked,true);assert.equal(lessonState(ls,['l1'],[{id:'a1',lesson_id:'l1'}],['a1'])[1].locked,false)});
+test('grouped student curriculum shows proper topic',()=>assert.equal(groupedLessons(orderedLessons(lessons,chapters,topics),chapters,topics)[0].topics[0].title,'Intro'));

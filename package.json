@@ -1,0 +1,60 @@
+{
+  "name": "courseflow-academy",
+  "private": true,
+  "version": "3.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.js",
+    "desktop:dev": "electron .",
+    "desktop:build": "electron-builder --win nsis",
+    "doctor": "node scripts/doctor.mjs",
+    "setup": "node scripts/setup.mjs",
+    "check:rollup": "node scripts/check-rollup.mjs",
+    "check:install": "node scripts/diagnose-install.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.4",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.1",
+    "obs-websocket-js": "^5.0.6",
+    "@react-three/fiber": "^8.18.0",
+    "@react-three/drei": "^9.122.0",
+    "three": "^0.175.0",
+    "zustand": "^5.0.0",
+    "manifold-3d": "^3.0.0",
+    "jszip": "^3.10.1"
+  },
+  "devDependencies": {
+    "vite": "^6.1.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^39.0.0",
+    "electron-builder": "^26.0.12",
+    "typescript": "^5.8.0"
+  },
+  "main": "desktop/main.mjs",
+  "build": {
+    "appId": "com.courseflow.studio",
+    "productName": "Courseflow Recording Studio",
+    "files": [
+      "desktop/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis"
+    },
+    "directories": {
+      "output": "release"
+    }
+  },
+  "overrides": {
+    "rollup": "npm:@rollup/wasm-node@^4.0.0"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}

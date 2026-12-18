@@ -1,0 +1,4 @@
+Babel parsing: main.jsx PASS; Builder.jsx PASS; media.js PASS; links.js PASS
+Edge TypeScript parse: PASS
+Vite production build: NOT RUN (native Windows dependencies in supplied archive; clean npm ci required)
+Live Frame.io V4 API playback: NOT RUN (requires OAuth/account access)

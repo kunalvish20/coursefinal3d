@@ -1,0 +1,218 @@
+
+> courseflow-academy@3.0.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: accept V4 File UUID
+ok 1 - accept V4 File UUID
+  ---
+  duration_ms: 5.234444
+  type: 'test'
+  ...
+# Subtest: accept Frame.io asset URL with UUID
+ok 2 - accept Frame.io asset URL with UUID
+  ---
+  duration_ms: 0.635894
+  type: 'test'
+  ...
+# Subtest: reject non-embeddable URL https://f.io/aBcd
+ok 3 - reject non-embeddable URL https://f.io/aBcd
+  ---
+  duration_ms: 0.815621
+  type: 'test'
+  ...
+# Subtest: reject non-embeddable URL https://frame.io/share/foo
+ok 4 - reject non-embeddable URL https://frame.io/share/foo
+  ---
+  duration_ms: 0.267875
+  type: 'test'
+  ...
+# Subtest: reject non-embeddable URL https://evil.com/files/93e4079d-0a8a-4bf3-96cd-e6a03c465e5e
+ok 5 - reject non-embeddable URL https://evil.com/files/93e4079d-0a8a-4bf3-96cd-e6a03c465e5e
+  ---
+  duration_ms: 0.408544
+  type: 'test'
+  ...
+# Subtest: reject non-embeddable URL http://next.frame.io/files/93e4079d-0a8a-4bf3-96cd-e6a03c465e5e
+ok 6 - reject non-embeddable URL http://next.frame.io/files/93e4079d-0a8a-4bf3-96cd-e6a03c465e5e
+  ---
+  duration_ms: 0.16951
+  type: 'test'
+  ...
+# Subtest: reject non-embeddable URL javascript:alert(1)
+ok 7 - reject non-embeddable URL javascript:alert(1)
+  ---
+  duration_ms: 0.30547
+  type: 'test'
+  ...
+# Subtest: reject non-embeddable URL https://next.frame.io/files/not-a-uuid
+ok 8 - reject non-embeddable URL https://next.frame.io/files/not-a-uuid
+  ---
+  duration_ms: 0.215136
+  type: 'test'
+  ...
+# Subtest: backend requires server credentials and enrollment
+ok 9 - backend requires server credentials and enrollment
+  ---
+  duration_ms: 1.476837
+  type: 'test'
+  ...
+# Subtest: student watches within CourseFlow instead of new tab
+ok 10 - student watches within CourseFlow instead of new tab
+  ---
+  duration_ms: 1.334516
+  type: 'test'
+  ...
+# Subtest: never presents embedded video as DRM
+ok 11 - never presents embedded video as DRM
+  ---
+  duration_ms: 0.871309
+  type: 'test'
+  ...
+# Subtest: private file id storage remains RLS protected
+ok 12 - private file id storage remains RLS protected
+  ---
+  duration_ms: 0.612118
+  type: 'test'
+  ...
+# Subtest: chapter ordering overrides legacy flat lesson positions
+ok 13 - chapter ordering overrides legacy flat lesson positions
+  ---
+  duration_ms: 1.831359
+  type: 'test'
+  ...
+# Subtest: assessment failure blocks next chapter
+ok 14 - assessment failure blocks next chapter
+  ---
+  duration_ms: 1.904118
+  type: 'test'
+  ...
+# Subtest: grouped student curriculum shows proper topic
+ok 15 - grouped student curriculum shows proper topic
+  ---
+  duration_ms: 0.265522
+  type: 'test'
+  ...
+# Subtest: production source has no legacy secure-media edge function
+ok 16 - production source has no legacy secure-media edge function
+  ---
+  duration_ms: 8.141095
+  type: 'test'
+  ...
+# Subtest: all relative project imports resolve to an included source file
+ok 17 - all relative project imports resolve to an included source file
+  ---
+  duration_ms: 7.043579
+  type: 'test'
+  ...
+# Subtest: guest-first commerce verifies captured payment and requires verified email for order claims
+ok 18 - guest-first commerce verifies captured payment and requires verified email for order claims
+  ---
+  duration_ms: 0.702644
+  type: 'test'
+  ...
+# Subtest: Frame.io access is server checked and old Mux disabled
+ok 19 - Frame.io access is server checked and old Mux disabled
+  ---
+  duration_ms: 0.209451
+  type: 'test'
+  ...
+# Subtest: Razorpay webhook still verifies signatures
+ok 20 - Razorpay webhook still verifies signatures
+  ---
+  duration_ms: 0.457537
+  type: 'test'
+  ...
+# Subtest: no .env.local or API tokens shipped in project source
+ok 21 - no .env.local or API tokens shipped in project source
+  ---
+  duration_ms: 0.377642
+  type: 'test'
+  ...
+# Subtest: first lesson only unlocked for new student
+ok 22 - first lesson only unlocked for new student
+  ---
+  duration_ms: 1.41641
+  type: 'test'
+  ...
+# Subtest: completing lesson 1 opens lesson 2
+ok 23 - completing lesson 1 opens lesson 2
+  ---
+  duration_ms: 0.318192
+  type: 'test'
+  ...
+# Subtest: assessment after second video blocks third video
+ok 24 - assessment after second video blocks third video
+  ---
+  duration_ms: 1.144544
+  type: 'test'
+  ...
+# Subtest: passing assessment opens third video
+ok 25 - passing assessment opens third video
+  ---
+  duration_ms: 0.119617
+  type: 'test'
+  ...
+# Subtest: admin can preview all lessons
+ok 26 - admin can preview all lessons
+  ---
+  duration_ms: 0.244676
+  type: 'test'
+  ...
+# Subtest: progress percentage handles zero
+ok 27 - progress percentage handles zero
+  ---
+  duration_ms: 0.105742
+  type: 'test'
+  ...
+# Subtest: all presets including true 4K 60
+ok 28 - all presets including true 4K 60
+  ---
+  duration_ms: 2.668776
+  type: 'test'
+  ...
+# Subtest: custom validation rejects invalid config
+ok 29 - custom validation rejects invalid config
+  ---
+  duration_ms: 0.457212
+  type: 'test'
+  ...
+# Subtest: storage and upload estimates
+ok 30 - storage and upload estimates
+  ---
+  duration_ms: 0.147623
+  type: 'test'
+  ...
+# Subtest: verify actual output and refuse downgrade
+ok 31 - verify actual output and refuse downgrade
+  ---
+  duration_ms: 0.312834
+  type: 'test'
+  ...
+# Subtest: x264 CRF mapping and rate controls
+ok 32 - x264 CRF mapping and rate controls
+  ---
+  duration_ms: 0.205351
+  type: 'test'
+  ...
+# Subtest: resumable offset parsing
+ok 33 - resumable offset parsing
+  ---
+  duration_ms: 0.205558
+  type: 'test'
+  ...
+# Subtest: streamed checksum
+ok 34 - streamed checksum
+  ---
+  duration_ms: 18.915531
+  type: 'test'
+  ...
+1..34
+# tests 34
+# suites 0
+# pass 34
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 245.561487

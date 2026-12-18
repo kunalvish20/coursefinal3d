@@ -1,0 +1,5 @@
+export function orderedLessons(lessons,chapters=[],topics=[]){
+ const rank=l=>{const t=topics.find(x=>x.id===l.subtopic_id),c=chapters.find(x=>x.id===t?.chapter_id);return [c?.position??0,c?.id??'',t?.position??0,t?.id??'',l.position,l.id]};
+ return [...lessons].sort((a,b)=>{const x=rank(a),y=rank(b);for(let i=0;i<x.length;i++){if(x[i]!==y[i])return typeof x[i]==='number'?x[i]-y[i]:String(x[i]).localeCompare(String(y[i]));}return 0}).map((l,i)=>({...l,source_position:l.position,position:i+1}));
+}
+export function groupedLessons(lessons,chapters,topics){const groups=[];for(const l of lessons){const t=topics.find(x=>x.id===l.subtopic_id),c=chapters.find(x=>x.id===t?.chapter_id);const key=c?.id||'legacy';let g=groups.find(x=>x.id===key);if(!g){g={id:key,title:c?.title||'Course introduction',topics:[]};groups.push(g)}let sub=g.topics.find(x=>x.id===(t?.id||'legacy'));if(!sub){sub={id:t?.id||'legacy',title:t?.title||'Lessons',lessons:[]};g.topics.push(sub)}sub.lessons.push(l)}return groups;}

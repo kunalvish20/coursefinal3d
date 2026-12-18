@@ -1,0 +1,112 @@
+
+> courseflow-academy@3.0.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: chapter ordering overrides legacy flat lesson positions
+ok 1 - chapter ordering overrides legacy flat lesson positions
+  ---
+  duration_ms: 2.471754
+  type: 'test'
+  ...
+# Subtest: assessment failure blocks next chapter
+ok 2 - assessment failure blocks next chapter
+  ---
+  duration_ms: 2.212634
+  type: 'test'
+  ...
+# Subtest: grouped student curriculum shows proper topic
+ok 3 - grouped student curriculum shows proper topic
+  ---
+  duration_ms: 0.815262
+  type: 'test'
+  ...
+# Subtest: first lesson only unlocked for new student
+ok 4 - first lesson only unlocked for new student
+  ---
+  duration_ms: 2.885788
+  type: 'test'
+  ...
+# Subtest: completing lesson 1 opens lesson 2
+ok 5 - completing lesson 1 opens lesson 2
+  ---
+  duration_ms: 0.317084
+  type: 'test'
+  ...
+# Subtest: assessment after second video blocks third video
+ok 6 - assessment after second video blocks third video
+  ---
+  duration_ms: 1.752432
+  type: 'test'
+  ...
+# Subtest: passing assessment opens third video
+ok 7 - passing assessment opens third video
+  ---
+  duration_ms: 0.250866
+  type: 'test'
+  ...
+# Subtest: admin can preview all lessons
+ok 8 - admin can preview all lessons
+  ---
+  duration_ms: 0.457026
+  type: 'test'
+  ...
+# Subtest: progress percentage handles zero
+ok 9 - progress percentage handles zero
+  ---
+  duration_ms: 0.209736
+  type: 'test'
+  ...
+# Subtest: all presets including true 4K 60
+ok 10 - all presets including true 4K 60
+  ---
+  duration_ms: 1.613203
+  type: 'test'
+  ...
+# Subtest: custom validation rejects invalid config
+ok 11 - custom validation rejects invalid config
+  ---
+  duration_ms: 0.385309
+  type: 'test'
+  ...
+# Subtest: storage and upload estimates
+ok 12 - storage and upload estimates
+  ---
+  duration_ms: 0.402814
+  type: 'test'
+  ...
+# Subtest: verify actual output and refuse downgrade
+ok 13 - verify actual output and refuse downgrade
+  ---
+  duration_ms: 0.310621
+  type: 'test'
+  ...
+# Subtest: x264 CRF mapping and rate controls
+ok 14 - x264 CRF mapping and rate controls
+  ---
+  duration_ms: 0.231815
+  type: 'test'
+  ...
+# Subtest: resumable offset parsing
+ok 15 - resumable offset parsing
+  ---
+  duration_ms: 0.487401
+  type: 'test'
+  ...
+# Subtest: streamed checksum
+ok 16 - streamed checksum
+  ---
+  duration_ms: 20.285854
+  type: 'test'
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 16
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 158.886711
+
+Additional checks: desktop Node syntax and web JS/JSX TypeScript parser passed. Synthetic 720p60 H.264 four-track 48kHz MKV and stream-copy MP4 passed ffprobe validation. npm registry DNS EAI_AGAIN prevented dependency install / production build. No live external services or OBS GPU testing.
